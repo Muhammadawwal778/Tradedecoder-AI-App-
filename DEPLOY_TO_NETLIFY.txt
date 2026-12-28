@@ -1,0 +1,6 @@
+NETLIFY DEPLOYMENT
+
+Upload the extracted folder that contains index.html, app.js, styles.css, supabase-config.js and netlify.toml.
+Do not upload only index.html.
+The included netlify.toml sets the publish directory to the project root.
+After deploy, open the HTTPS URL and test Create account.
